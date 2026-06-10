@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+  </head>
+  <body class="bg-primary-subtle">
+    <div class="container-fluid">
+      <div class="bg-primary text-white rounded-4 p-4 mb-4 mt-1">
+        <h2 class="fw-bold">Quản lý danh sách sản phẩm</h2>
+        <p>
+          Giao diện nhập liệu và hiển thị danh sách sản phẩm một cách trực quan, rõ ràng.
+        </p>
+      </div>
+      <div class="row">
+        <div class="col-md-5">
+          <div class="card border-0 rounded-4">
+            <div class="card-header bg-white">
+              <h5 class="fw-bold mt-2">Thêm sản phẩm mới</h5>
+              <p class="text-muted small">
+                Nhập đầy đủ thông tin để thêm sản phẩm vào danh sách.
+              </p>
+            </div>
+            <div class="card-body">
+              <form>
+                <div>
+                  <label class="form-label fw-bold">Tên sản phẩm</label>
+                  <input type="text" class="form-control" placeholder="Nhập tên sản phẩm" />
+                </div>
+                <div>
+                  <label class="form-label fw-bold mt-3">Danh mục</label>
+                  <select class="form-select">
+                    <option>--Chọn danh mục--</option>
+                    <option>Điện thoại</option>
+                    <option>Máy tính</option>
+                    <option>Chuột</option>
+                    <option>Tai nghe</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label fw-bold mt-3">Giá</label>
+                  <input type="number" class="form-control" placeholder="Nhập giá" />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-bold mt-3">Trạng thái còn hàng</label>
+                  <select class="form-select">
+                    <option>Còn hàng</option>
+                    <option>Hết hàng</option>
+                  </select>
+                </div>
+                <div class="d-flex gap-3">
+                  <button type="button" class="btn btn-primary flex-fill rounded-3 fw-bold">Thêm sản phẩm</button>
+                  <button type="reset" class="btn btn-light btn btn-outline-secondary rounded-3 text-dark fw-bold">Làm mới form</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-7">
+          <div class="card border-0 rounded-4 h-100">
+            <div class="card-header bg-white">
+              <h5 class="fw-bold mt-2">Danh sách sản phẩm</h5>
+              <p class="text-muted small">
+                Danh sách sản phẩm mẫu được hiển thị từ dữ liệu hệ thống.
+              </p>
+            </div>
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-hover text-center">
+                  <thead class="table-light">
+                    <tr>
+                      <th>STT</th>
+                      <th>TÊN SẢN PHẨM</th>
+                      <th>DANH MỤC</th>
+                      <th>GIÁ</th>
+                      <th>TRẠNG THÁI</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1</td>
+                      <td>Điện thoại iPhone 15</td>
+                      <td>Điện thoại</td>
+                      <td>24.990.000 đ</td>
+                      <td>
+                        <span class="badge bg-success-subtle text-success p-2 rounded-5"
+                          >Còn hàng</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>2</td>
+                      <td>Máy tính bảng Samsung Galaxy Tab 59</td>
+                      <td>Máy tính bảng</td>
+                      <td>18.500.000 đ</td>
+                      <td>
+                        <span class="badge bg-success-subtle text-success p-2 rounded-5"
+                          >Còn hàng</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>3</td>
+                      <td>Chuột Logitech MX Master 35</td>
+                      <td>Phụ kiện</td>
+                      <td>2.490.000 đ</td>
+                      <td>
+                        <span class="badge bg-danger-subtle text-danger p-2 rounded-5"
+                          >Hết hàng</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>4</td>
+                      <td>Máy tính xách tay Macbook Air M3</td>
+                      <td>Laptop</td>
+                      <td>31.990.000 đ</td>
+                      <td>
+                        <span class="badge bg-success-subtle text-success p-2 rounded-5"
+                          >Còn hàng</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>5</td>
+                      <td>Tai nghe Sony WH-1000XM5</td>
+                      <td>Tai nghe</td>
+                      <td>24.990.000 Đ</td>
+                      <td>
+                        <span class="badge bg-success-subtle text-success p-2 rounded-5"
+                          >Còn hàng</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
